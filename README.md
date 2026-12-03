@@ -4,6 +4,12 @@ Consola para tablet que registra retiros de inventario directamente en Odoo. Sus
 la captura manual de movimientos: el operador busca el producto, elige el lote, firma
 en pantalla, y la app escribe el movimiento en Odoo vía JSON-RPC.
 
+## Capturas
+
+| Acceso | Selección de modo |
+|---|---|
+| ![Pantalla de acceso con PIN](docs/login.png) | ![Selección de modo de trabajo](docs/modos.png) |
+
 ## Qué hace
 
 - **Retiro de Componentes** y **Salida de Producto Terminado**: lista las transferencias
