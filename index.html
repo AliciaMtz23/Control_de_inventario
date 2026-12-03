@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es" translate="no">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Sin esto, Chrome ofrece (o hasta traduce solo) la página en tablets con el idioma del
+         sistema distinto — y su traducción reescribe el DOM por fuera de React, chocando con
+         los re-renders y tronando con "insertBefore ... no es un hijo de este nodo". -->
+    <meta name="google" content="notranslate" />
+    <title>Retiro de Inventario</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

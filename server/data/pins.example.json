@@ -1,0 +1,4 @@
+{
+  "almacen": "<sal_en_hex>:<hash_scrypt_en_hex>",
+  "master": "<sal_en_hex>:<hash_scrypt_en_hex>"
+}
